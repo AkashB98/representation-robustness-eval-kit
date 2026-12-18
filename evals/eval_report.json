@@ -1,0 +1,135 @@
+{
+  "corpus": {
+    "attempts_per_solver_per_representation": 80,
+    "representations": [
+      "text",
+      "json",
+      "ascii"
+    ],
+    "tasks": 40,
+    "variants_per_representation": 2
+  },
+  "equivalence": {
+    "corrupted_checked": 360,
+    "corrupted_rejected": 360,
+    "corrupted_rejection_rate": 1.0,
+    "round_trip_checked": 240,
+    "round_trip_passed": 240,
+    "round_trip_rate": 1.0
+  },
+  "passed": 12,
+  "recorded_solver_sample": {
+    "by_representation": {
+      "ascii": {
+        "attempts": 12,
+        "success_rate": 1.0,
+        "successes": 12
+      },
+      "json": {
+        "attempts": 12,
+        "success_rate": 1.0,
+        "successes": 12
+      },
+      "text": {
+        "attempts": 12,
+        "success_rate": 1.0,
+        "successes": 12
+      }
+    },
+    "covered_attempts": 36,
+    "errors": 0,
+    "records": 36,
+    "success_rate": 1.0
+  },
+  "results": [
+    {
+      "detail": "{'tasks': 40, 'representations': ['text', 'json', 'ascii'], 'variants_per_representation': 2, 'attempts_per_solver_per_representation': 80}",
+      "eval": "E1_corpus_shape",
+      "pass": true
+    },
+    {
+      "detail": "240/240",
+      "eval": "E2_round_trip_equivalence_100pct",
+      "pass": true
+    },
+    {
+      "detail": "360/360",
+      "eval": "E3_corrupted_renderings_all_rejected",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E4_determinism",
+      "pass": true
+    },
+    {
+      "detail": "{'text': 1.0, 'json': 1.0, 'ascii': 1.0}",
+      "eval": "E5_fair_per_representation",
+      "pass": true
+    },
+    {
+      "detail": "gap=0.0 ci=[0.0, 0.0]",
+      "eval": "E6_fair_gap_must_not_flag",
+      "pass": true
+    },
+    {
+      "detail": "{'text': 0.0, 'json': 0.0, 'ascii': 0.5}",
+      "eval": "E7_fragile_per_representation",
+      "pass": true
+    },
+    {
+      "detail": "gap=0.5 ci=[0.5, 0.5]",
+      "eval": "E8_fragile_gap_shows_planted_weakness",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E9_metrics_in_range",
+      "pass": true
+    },
+    {
+      "detail": "records=36 errors=0",
+      "eval": "E10_recorded_sample_shape",
+      "pass": true
+    },
+    {
+      "detail": "success=1.0",
+      "eval": "E11_recorded_sample_success",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "eval": "E12_bootstrap_reported",
+      "pass": true
+    }
+  ],
+  "solvers": {
+    "fair": {
+      "bootstrap_samples": 2000,
+      "jaggedness_gap": 0.0,
+      "jaggedness_gap_ci95": [
+        0.0,
+        0.0
+      ],
+      "per_representation": {
+        "ascii": 1.0,
+        "json": 1.0,
+        "text": 1.0
+      }
+    },
+    "fragile": {
+      "bootstrap_samples": 2000,
+      "jaggedness_gap": 0.5,
+      "jaggedness_gap_ci95": [
+        0.5,
+        0.5
+      ],
+      "per_representation": {
+        "ascii": 0.5,
+        "json": 0.0,
+        "text": 0.0
+      }
+    }
+  },
+  "total": 12
+}
